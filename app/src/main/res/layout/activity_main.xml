@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <!-- Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Venkatesh"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#1C1B1F"
+        android:layout_marginBottom="6dp" />
+
+    <!-- Role -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Java Android Developer"
+        android:textSize="16sp"
+        android:textColor="#49454F"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Projects Button -->
+    <Button
+        android:id="@+id/btnProjects"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Projects"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Skills Button -->
+    <Button
+        android:id="@+id/btnSkills"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Skills"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="20dp" />
+
+    <!-- GitHub Button -->
+    <Button
+        android:id="@+id/btnGithub"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="GitHub"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="12dp" />
+
+    <!-- LinkedIn Button -->
+    <Button
+        android:id="@+id/btnLinkedIn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LinkedIn"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/rounded_button" />
+
+</LinearLayout>
